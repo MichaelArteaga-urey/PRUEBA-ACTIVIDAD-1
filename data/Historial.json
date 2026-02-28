@@ -1,0 +1,6 @@
+[
+  { "id":1, "descripcion":"Transferencia 1", "valor":-50 },
+  { "id":2, "descripcion":"Transferencia 2", "valor":-30 },
+  { "id":3, "descripcion":"Transferencia 3", "valor":200 },
+  { "id":4, "descripcion":"Transferencia 4", "valor":-25 }
+]
